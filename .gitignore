@@ -1,0 +1,14 @@
+# Environments
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary/Unwanted
+archive_unwanted/
+server.log
+server.err
